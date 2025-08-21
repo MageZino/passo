@@ -1,0 +1,126 @@
+/* Mantenha o seu body e slide */
+body {
+    background-color: #1c1c1c;
+    color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    transition: background-color 0.5s ease;
+}
+
+.slide {
+    width: 80%;
+    max-width: 900px;
+    padding: 40px;
+    background-color: #242424;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s forwards;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Alinhamento ao topo */
+    align-items: center;
+    text-align: center;
+    height: 90vh;
+    position: relative; /* Para o botão "Próximo" */
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.slide h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-align: left;
+    width: 100%;
+}
+
+/* Novo estilo para o container de cores e design */
+.content-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 50px; /* Adiciona um espaço abaixo do título */
+}
+
+/* Seção de Cores */
+.colors-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1; /* Permite que o container de cores ocupe espaço */
+    text-align: left;
+    margin-right: 20px;
+}
+
+.colors-section h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.color-swatch {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.blue-dark { background-color: #1a508b; }
+.blue-medium { background-color: #3f7ac4; }
+.blue-light { background-color: #8cbcf2; }
+.white-light { background-color: #f0f0f0; }
+
+
+/* Seção de Design */
+.design-section {
+    flex: 2; /* Faz com que o container de design seja maior que o de cores */
+    text-align: left;
+    
+}
+
+.design-section h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.design-section p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+/* Novo estilo para o botão "Próximo" */
+.next-button {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+}
+
+.nav-button {
+    background-color: transparent;
+    border: 2px solid #f0f0f0; /* Adiciona uma borda branca */
+    color: #f0f0f0;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.nav-button:hover {
+    background-color: #1a508b;
+    transform: scale(1.05);
+}

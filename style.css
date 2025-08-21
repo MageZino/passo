@@ -1,0 +1,202 @@
+body {
+    background-color: #1c1c1c;
+    color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    transition: background-color 0.5s ease;
+}
+
+.slide {
+    width: 80%;
+    max-width: 900px;
+    padding: 40px;
+    background-color: #242424;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s forwards;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 90vh; /* Ajustado para melhor visualização */
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.slide h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.slide p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+
+
+.button-container {
+    margin-top: auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.nav-button {
+    background-color: #333;
+    color: #f0f0f0;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.next-button {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+}
+
+.nav-button:hover {
+    background-color: #1a508b;
+    transform: scale(1.05);
+}
+
+.explore-button {
+    background-color: #1a508b;
+    color: #f0f0f0;
+    border: none;
+    padding: 20px 40px;
+    border-radius: 50px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-decoration: none;
+}
+
+.explore-button:hover {
+    background-color: #133c69;
+    transform: scale(1.05);
+}
+
+/* Estilo para o botão de rolar a tela para baixo */
+.scroll-down-button {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #f0f0f0;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    z-index: 1000;
+}
+
+.scroll-down-button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateX(-50%) scale(1.1);
+}
+
+.member-names {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    font-size: 0.9em;
+    color: #888;
+}
+
+.content-box {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    text-align: left;
+    width: 100%;
+}
+
+.content-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.design-points {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.design-points li {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    display: flex;
+    align-items: flex-start;
+}
+
+.design-points li::before {
+    content: '';
+    width: 15px;
+    height: 15px;
+    background-color: #1a508b;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 15px;
+    flex-shrink: 0;
+    margin-top: 5px;
+}
+
+.code-snippet {
+    background-color: #1c1c1c;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin-top: 10px;
+}
+
+pre {
+    margin: 0;
+    font-family: "Courier New", Courier, monospace;
+}
+
+.end-box {
+    background-color: #f0f0f0;
+    color: #1c1c1c;
+    padding: 50px;
+    border-radius: 8px;
+    width: 80%;
+    margin-top: 30px;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
